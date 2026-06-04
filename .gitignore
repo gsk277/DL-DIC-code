@@ -1,0 +1,37 @@
+# Large local datasets and generated experiment outputs
+实验数据/
+实验结果/
+数据集/
+综述/
+大论文/
+结构健康检测/
+
+# Papers and local document drafts
+*.pdf
+*.docx
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights and exported models
+*.pth
+*.pt
+*.ckpt
+*.pth.tar
+*.onnx
+*.h5
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Local environments and editor settings
+.venv/
+venv/
+.env
+.vscode/
