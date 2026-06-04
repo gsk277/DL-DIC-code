@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+opencv-python-headless
+pillow
+tqdm
+tensorboard
+matplotlib
+timm
+einops
+thop
+psutil
