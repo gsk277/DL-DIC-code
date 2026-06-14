@@ -1,14 +1,26 @@
-# Large local datasets and generated experiment outputs
+# Keep Git focused on code and AutoDL workflow.
+# Large data, thesis documents, literature PDFs, and generated results stay local.
+
+# Local datasets and generated experiment outputs
 实验数据/
 实验结果/
 数据集/
-综述/
-大论文/
-结构健康检测/
 
-# Papers and local document drafts
+# Thesis documents, literature notes, and paper/PPT outputs
+大论文/
+综述/
+结构健康检测/
 *.pdf
 *.docx
+*.pptx
+
+# Generated Codex/render/cache folders
+outputs/
+render_tmp/
+render_tmp_word/
+大论文/_Codex过程归档_可删/
+**/_formula_cache/
+**/_formula_native_cache/
 
 # Python cache files
 __pycache__/
@@ -28,6 +40,7 @@ __pycache__/
 *.rar
 *.7z
 *.tar
+*.tar.gz
 *.gz
 
 # Local environments and editor settings
